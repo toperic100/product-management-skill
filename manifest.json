@@ -1,0 +1,59 @@
+{
+  "project": "Models Skill System",
+  "generated_at": "2026-04-04",
+  "statistics": {
+    "total_frameworks": 100,
+    "total_skills": 12,
+    "total_files": 30
+  },
+  "file_structure": {
+    "skills": [
+      "skills/11_沟通叙事导演.md",
+      "skills/12_系统思维大师.md",
+      "skills/01_用户洞察引擎.md",
+      "skills/02_体验可视化师.md",
+      "skills/07_商业模式架构师.md",
+      "skills/08_增长飞轮工程师.md",
+      "skills/09_战略定位导航.md",
+      "skills/05_方案评估裁判.md",
+      "skills/06_实验验证科学家.md",
+      "skills/03_问题定义专家.md",
+      "skills/04_创意生成大师.md",
+      "skills/10_产品交付指挥官.md"
+    ],
+    "references": {
+      "templates": [
+        "references/templates/01_interview_script.md",
+        "references/templates/07_lean_canvas_template.md",
+        "references/templates/08_aarrr_template.md",
+        "references/templates/02_journey_map_template.md",
+        "references/templates/03_pov_template.md",
+        "references/templates/06_experiment_doc.md",
+        "references/templates/11_competitor_template.md",
+        "references/templates/01_persona_template.md",
+        "references/templates/05_rice_template.md"
+      ],
+      "cheatsheets": [
+        "references/cheatsheets/all_frameworks_cheatsheet.md",
+        "references/cheatsheets/skill_selector.md"
+      ]
+    },
+    "scripts": [
+      "scripts/skill_invoker.py",
+      "scripts/framework_query.py",
+      "scripts/workflow_generator.py"
+    ],
+    "data": [
+      "skills_metadata.json",
+      "frameworks_data.json",
+      "complete_index.json"
+    ]
+  },
+  "usage_guide": {
+    "quick_start": "查看 README.md 了解整体结构",
+    "use_skill": "在 skills/ 目录找到对应Skill文档，按流程执行",
+    "use_template": "在 references/templates/ 找到对应模板，填空使用",
+    "use_script": "在 scripts/ 运行Python脚本自动化操作",
+    "query_framework": "使用 scripts/framework_query.py 查询100个框架"
+  }
+}
